@@ -1,0 +1,55 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    padding: 20px;
+}
+h1{
+    color: blue;
+}
+.logo{
+    grid-area: cabecalho;
+    background-color:blue;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+} 
+nav{
+    text-align: center;
+    background-color: blue;
+    padding: 20px;
+    text-decoration: underline; 
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 20px;
+}
+nav a:hover {
+    color: red;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.card{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-sizing: border-box;
+    box-shadow: 0 2px 6px #cccccc;
+}
+.rodape{
+    grid-area: rodape;
+    background-color: #1976d2;
+    border-radius: 20px;
+    border: 30px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
